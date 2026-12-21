@@ -23,7 +23,7 @@ Codyssey React SPA 미션을 진행하면서 컴포넌트 설계, 라우팅, 상
 - Routing: React Router
 - Backend & Database: Supabase, PostgreSQL
 - Authentication: Supabase Anonymous Auth
-- Deployment: Vercel (예정)
+- Deployment: Vercel 
 - Version Control: Git, GitHub
 
 ## 4. 프로젝트 구조
@@ -104,3 +104,8 @@ Supabase RLS를 이용해 사용자가 자신이 등록한 학습 데이터만 �
 - 잘못된 경로 접근 시 Not Found 확인
 - npm run build 성공
 - npm run lint 오류 없음
+
+## 서비스 접속
+
+- 배포 URL: https://studylog-liard-two.vercel.app
+- GitHub: https://github.com/dlsmfcks/studylog
