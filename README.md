@@ -319,6 +319,24 @@ Supabase는 PostgreSQL 기반 데이터베이스와 API, 인증 등의 기능을
 
 ![빈 상태](docs/screenshots/10.empty-state.png)
 
+### 배포 환경 API 동작 로그
+
+Vercel 배포 환경에서 Chrome 개발자 도구의
+Network 탭을 활용하여 Supabase API 요청 및
+응답 상태를 확인했습니다.
+
+#### 조회 (GET)
+![조회 로그](docs/screenshots/11.network-read.png)
+
+#### 등록 (POST)
+![등록 로그](docs/screenshots/12.network-create.png)
+
+#### 수정 (PATCH)
+![수정 로그](docs/screenshots/13.network-update.png)
+
+#### 삭제 (DELETE)
+![삭제 로그](docs/screenshots/14.network-delete.png)
+
 ### 배포 환경 CRUD 테스트 결과
 
 Vercel에 배포된 서비스에서 직접 CRUD 기능을
